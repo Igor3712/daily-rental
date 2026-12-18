@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- домик: крыша и стены -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,27 L23,54 L33,54 L33,81 L75,81 L75,54 L85,54 Z" />
+    <!-- дверь -->
+    <path
+        android:fillColor="#1B6B4F"
+        android:pathData="M48,81 L48,62 L60,62 L60,81 Z" />
+    <!-- окошко -->
+    <path
+        android:fillColor="#1B6B4F"
+        android:pathData="M64,58 L70,58 L70,64 L64,64 Z" />
+</vector>
